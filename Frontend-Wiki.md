@@ -1,4 +1,4 @@
-### All of the frontend functionality is focused to the 'src' folder -- all other files apart from the .env are generated through 'Create-react-app' ###
+All of the frontend functionality is focused to the 'src' folder -- all other files apart from the .env are generated through 'Create-react-app'
 
 For the frontend to point correctly to the backend routes, you need a '.env' file in the root directory of the frontend app containing the following line:
 
